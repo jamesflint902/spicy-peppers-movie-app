@@ -11,8 +11,11 @@ function App() {
     <>
       <section id="center">
         <div className="hero">
+              <div className="bg-red-500 text-white p-8 text-3xl">
+      Tailwind!
+    </div>
           <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
+          {/* <img src={reactLogo} className="framework" alt="React logo" /> */}
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
